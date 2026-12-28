@@ -17,7 +17,7 @@
     <p class="description">Today&#x27;s most upvoted ML papers on Hugging Face, sorted by community votes.</p>
     <section>
       <div class="entry">
-        <div class="date">↑ 234</div>
+        <div class="date">↑ 240</div>
         <div class="content">
           <details>
             <summary>3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements<span class="feed-name">Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, et al.</span></summary>
@@ -27,12 +27,22 @@
         </div>
       </div>
       <div class="entry">
-        <div class="date">↑ 189</div>
+        <div class="date">↑ 191</div>
         <div class="content">
           <details>
             <summary>RSIBench: Can AI Agents Improve Their Own Harnesses?<span class="feed-name">Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, et al.</span></summary>
             <p class="summary">Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks?…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.41450">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41450">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 80</div>
+        <div class="content">
+          <details>
+            <summary>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction<span class="feed-name">Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, et al.</span></summary>
+            <p class="summary">Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41456">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41456">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -90,16 +100,6 @@
         <div class="date">↑ 15</div>
         <div class="content">
           <details>
-            <summary>The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache<span class="feed-name">Lucian Bicsi</span></summary>
-            <p class="summary">Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token&#x27;s keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers&#x27; keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40502">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40502">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 14</div>
-        <div class="content">
-          <details>
             <summary>Nesterov Policy Optimization<span class="feed-name">Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, et al.</span></summary>
             <p class="summary">Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.41057">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41057">arxiv</a></p>
@@ -110,9 +110,9 @@
         <div class="date">↑ 13</div>
         <div class="content">
           <details>
-            <summary>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs<span class="feed-name">Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, et al.</span></summary>
-            <p class="summary">LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40097">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40097">arxiv</a></p>
+            <summary>NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale<span class="feed-name">Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, et al.</span></summary>
+            <p class="summary">Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41334">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41334">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -127,7 +127,7 @@
         </div>
       </div>
       <div class="entry">
-        <div class="date">↑ 10</div>
+        <div class="date">↑ 11</div>
         <div class="content">
           <details>
             <summary>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning<span class="feed-name">Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, et al.</span></summary>
@@ -138,16 +138,6 @@
       </div>
       <div class="entry">
         <div class="date">↑ 9</div>
-        <div class="content">
-          <details>
-            <summary>What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast<span class="feed-name">Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, et al.</span></summary>
-            <p class="summary">On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40749">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40749">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 6</div>
         <div class="content">
           <details>
             <summary>Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback<span class="feed-name">Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, et al.</span></summary>
@@ -167,12 +157,12 @@
         </div>
       </div>
       <div class="entry">
-        <div class="date">↑ 4</div>
+        <div class="date">↑ 3</div>
         <div class="content">
           <details>
-            <summary>WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?<span class="feed-name">WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, et al.</span></summary>
-            <p class="summary">We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&#x27;s high reasoning setting, on 33 tasks in…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40532">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40532">arxiv</a></p>
+            <summary>Motion World Models for Robot Control<span class="feed-name">Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, et al.</span></summary>
+            <p class="summary">We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41448">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41448">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -210,16 +200,6 @@
         <div class="date">↑ 1</div>
         <div class="content">
           <details>
-            <summary>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction<span class="feed-name">Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, et al.</span></summary>
-            <p class="summary">Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.41456">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41456">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 1</div>
-        <div class="content">
-          <details>
             <summary>GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents<span class="feed-name">Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, et al.</span></summary>
             <p class="summary">Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.41331">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41331">arxiv</a></p>
@@ -240,19 +220,9 @@
         <div class="date">↑ 1</div>
         <div class="content">
           <details>
-            <summary>A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence<span class="feed-name">Syed Haseeb Shah</span></summary>
-            <p class="summary">A system dynamics model is used to examine whether such a loop could run away and how fast capability could grow. The outcome depends on how much additional research a more capable system produces as computing power increases. Growth stays finite if successive increases in computing power bring smaller research gains. Runaway can occur if these gains stay constant, even when new discoveries…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40616">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40616">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 1</div>
-        <div class="content">
-          <details>
-            <summary>AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents<span class="feed-name">The Hieu Pham, Phuc Huynh, Long Quan Ton, Duc Dung Nguyen</span></summary>
-            <p class="summary">Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a benchmark for evaluating Audio as Context:…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40235">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40235">arxiv</a></p>
+            <summary>PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training<span class="feed-name">Lingyun Zhang, Shixi Yang, Kaige Mao, Henghua Zhang, et al.</span></summary>
+            <p class="summary">Sequence pipeline parallelism (SPP) improves the efficiency of long-context LLM training by scheduling sequence chunks as pipeline micro-batches. Most existing SPP methods target dense attention models, modeling chunk cost with a single function and balancing it across chunks. However, as modern LLMs adopt sparse, linear, and hybrid attention mechanisms, cost heterogeneity across attention…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.40826">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40826">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -310,9 +280,89 @@
         <div class="date">↑ 0</div>
         <div class="content">
           <details>
+            <summary>Public Transport Accessibility Levels (PTAL) in Beirut and the Implications of Using Different AI-Derived Population Datasets<span class="feed-name">N. Sari Aslam, N. Tzivanakis, A. Agarwal, M. T. Kurbucz, et al.</span></summary>
+            <p class="summary">Many Global South cities rely on AI-derived population data for planning when census information is outdated or spatially coarse. These datasets differ in how they allocate people, which may affect planning decisions, particularly in Lebanon, where no census has been conducted since 1932. This chapter uses public transport accessibility levels (PTAL) and AI-derived population data to assess how…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41367">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41367">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
             <summary>MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions<span class="feed-name">Kefei Yan, Ziyi Yang, Hanlong Liu</span></summary>
             <p class="summary">Can an agent solve the same logic puzzle from a floor plan and from a written description of it? MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles. Agents can inspect and edit the board and run code. They must place every person correctly and identify the culprit. Three models solved 98.1-98.7% of the paired puzzles in a text interface and 47.3-71.0% in a…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.41301">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41301">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models<span class="feed-name">Luiz Eduardo F. C. Lopes, Giovanni Micaroni, Pedro Henrique Machado Zanineli, Marcelo Archanjo, et al.</span></summary>
+            <p class="summary">Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41290">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41290">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Similar Returns, Similar Holdings? A Partial Membership Approach to Comparing Mutual Funds<span class="feed-name">Sonya Lakhani, Jared N. Lakhani</span></summary>
+            <p class="summary">Can a fund&#x27;s past returns identify which other funds have similar holdings? We study 326 U.S. mutual fund portfolios from 34 fund families. A partial membership (PM) model estimates latent profiles from monthly fund returns and represents each fund by its membership weights on those profiles. We rank candidate peers by the overlap of their membership weights and evaluate the rankings against…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41277">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41277">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Drifting apart: Suomi NPP and NOAA-20 nighttime lights across the satellite switch<span class="feed-name">Serik Iskakov</span></summary>
+            <p class="summary">Satellite images of nighttime lights are widely used to measure regional economic activity. NASA&#x27;s Black Marble products, the main source of calibrated nighttime lights since 2012, were built from the VIIRS instrument on the Suomi NPP satellite, whose data delivery ended in November 2026; the series now continues from NOAA-20. I compare the two satellites&#x27; annual composites over 2018-2025, the…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41248">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41248">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations<span class="feed-name">Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov</span></summary>
+            <p class="summary">Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41232">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41232">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values<span class="feed-name">Zhiyang Niu, Shirong Cai, Weinan Zhang, Shuhan Qi, et al.</span></summary>
+            <p class="summary">A text-to-SQL system can omit a condition from a question and still select exactly the right rows. Detecting the omission requires a record that violates just that condition. We study how a benchmark designer can supply such evidence before seeing any predictions. We form test rows by recombining values observed in each column. For filters that conjoin column intervals, we derive the minimum…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41206">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41206">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Local Conservative Dynamics of Binary Systems at Sixth Post-Newtonian Order<span class="feed-name">Yun Fang, Xingyu Lu, Huan Xu, Yuchen Yang, et al.</span></summary>
+            <p class="summary">We derive the local conservative Hamiltonian at sixth post-Newtonian order for two nonspinning point masses on general orbits and at arbitrary mass ratio. At this order the binding energy and periastron advance depend on interactions at sixth and seventh order in Newton&#x27;s constant G, beyond the reach of a fifth-order scattering calculation. With a common prescription for subtracting the…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41164">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41164">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Flip-chip hybridisation at 25 um-pitch using ENIG bumping and anisotropic conductive films<span class="feed-name">Ahmet Lale, Giovanni Calderini, Dominik Dannheim, Moritz Lauser, et al.</span></summary>
+            <p class="summary">Fine-pitch hybridisation processes are essential for next-generation pixel detectors and high-density microelectronic assemblies. Conventional bump-bonding techniques, although well established, are costly and challenging to implement for single-die applications, which are particularly relevant for research, development and prototyping involving multi-project wafers. In this work, we present the…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41161">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41161">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -350,9 +400,49 @@
         <div class="date">↑ 0</div>
         <div class="content">
           <details>
+            <summary>Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?<span class="feed-name">Owaiss Talbi, Rishabh, Hadi Zadeh-Haghighi, Christoph Simon</span></summary>
+            <p class="summary">Night-migratory songbirds can detect Earth&#x27;s magnetic field within minutes of takeoff, even on moonless nights. The leading explanation is a light-driven radical-pair reaction in the retinal protein cryptochrome 4a (CRY4a). Earlier theory bounded the precision of such a compass by assuming that the receptor absorbs every photon reaching the retina, but only photons absorbed by CRY4a can form a…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41083">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41083">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
             <summary>PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models<span class="feed-name">Lngel Kyo</span></summary>
             <p class="summary">GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.41052">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41052">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Comparing effects in additive models with applications to electricity prices<span class="feed-name">Lujia Bai, Monika Zimmermann, Antonia Arsova, Holger Dette, et al.</span></summary>
+            <p class="summary">Wind and solar power generation tend to reduce electricity prices through the merit-order effect. We investigate whether the price effects of wind and solar generation forecasts coincide in the German day-ahead market after adjusting both forecasts for trend and seasonality. This question motivates simultaneous inference for the difference d=f_1-f_2 between two centered smooth components of an…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41048">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41048">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>Is Explicit Phonetic Knowledge Worth It for Whisper? Cue Weighting and Knowledge Injection for the Korean Lenis-Aspirated-Fortis Contrast<span class="feed-name">Joon Park, Geonhwi Hwang</span></summary>
+            <p class="summary">Large speech recognizers are trained without explicit phonetic knowledge. We test whether such knowledge adds to what Whisper has learned from data, using the Korean lenis-aspirated-fortis contrast in read speech. In Seoul Korean, the lenis-aspirated distinction is shifting from voice onset time (VOT), the cue that separates stop categories in many languages, to the fundamental frequency (F0) of…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41034">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41034">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography<span class="feed-name">Jieyu Zheng</span></summary>
+            <p class="summary">Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly optimizes coefficient layouts and modular reductions…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.41018">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.41018">arxiv</a></p>
           </details>
         </div>
       </div>
@@ -390,6 +480,26 @@
         <div class="date">↑ 0</div>
         <div class="content">
           <details>
+            <summary>Closed-Loop Decision-Focused Learning for Model Predictive Control of Hybrid Energy Storage in AI Data Centers<span class="feed-name">Qichao Cao, Lidong Guo, Zongnan Jiang, Changqing Wang, et al.</span></summary>
+            <p class="summary">Artificial intelligence data centers are expanding rapidly, and their load fluctuations can stress grid infrastructure. A hybrid energy storage system (HESS) can help smooth grid import by using load predictions to schedule charging and discharging through model predictive control (MPC). However, load predictors are often trained independently of control, and lower prediction error does not…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.40849">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40849">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
+            <summary>ORIGIN-0: Embracing Action-Centric Physical AI Pretraining<span class="feed-name">Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, et al.</span></summary>
+            <p class="summary">While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.40796">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40796">arxiv</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">↑ 0</div>
+        <div class="content">
+          <details>
             <summary>Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices<span class="feed-name">Sneha Deshmukh</span></summary>
             <p class="summary">Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for…</p>
             <p class="link-line"><a href="https://huggingface.co/papers/2612.40754">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40754">arxiv</a></p>
@@ -400,119 +510,9 @@
         <div class="date">↑ 0</div>
         <div class="content">
           <details>
-            <summary>UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs<span class="feed-name">Zihao He, Songhua Liu</span></summary>
-            <p class="summary">Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores,…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40750">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40750">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>Compact and Unified Feed-Forward 4D Gaussian Splatting<span class="feed-name">Minseo Lee, Joonhyuk Park, Byeonghyeon Lee, Minhyeok Roh, et al.</span></summary>
-            <p class="summary">4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40687">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40687">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>GRAM: Geometric Relational Action Model for Robotic Manipulation<span class="feed-name">Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, et al.</span></summary>
-            <p class="summary">Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40603">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40603">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction<span class="feed-name">Mengze Hong, Brian Li, Hongyu Shan, Ethan Liu, et al.</span></summary>
-            <p class="summary">Human interaction is inherently streaming and always-on, yet most strong omnimodal models remain turn-based, and single-sequence streaming protocols interleave observations with reply tokens in ways that disrupt generation and shift the base output distribution. We present Tango-Realtime-36B and Tango-Realtime-Lite (9B), rapidly adapting turn-based backbones to full-duplex audiovisual…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40543">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40543">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>Blink&#x27;s Awakening: A Recipe for Fast Static Embedding Models<span class="feed-name">Stéphan Tulkens, Thomas van Dongen</span></summary>
-            <p class="summary">Static embedding models represent a text as the mean of its token vectors. With no attention or feed-forward layers, they are orders of magnitude faster than transformer encoders while retaining strong retrieval and similarity performance. We present three static models: blink-8M (English, 7.7M parameters), blink-multilingual-64M (100+ languages, 64.0M parameters), and blink-code-16M (code…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40504">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40504">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction<span class="feed-name">Shaocong Dong, Lihe Ding, Feiyu Yao, Chenxiao Yang, et al.</span></summary>
-            <p class="summary">Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40471">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40471">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence<span class="feed-name">Yuzhe Sun, Zhe Dong, Haochen Jiang, Yuchen Ma, et al.</span></summary>
-            <p class="summary">Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40468">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40468">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma<span class="feed-name">Xiangyu Wen, Ruizhe Chen, Hengrui Gu, Haowen Xu, et al.</span></summary>
-            <p class="summary">The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes -- underpins modern biology and medicine, from mRNA therapeutics and genome editors to engineered proteins. Yet it remains unclear whether AI agents can carry out real biomolecular research and design across these modalities, because…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40388">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40388">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements<span class="feed-name">Aniket Gupta, Zihao Dong, Ajinkya Bhandare, Andrew Snowdy, et al.</span></summary>
-            <p class="summary">Reliable collaborative SLAM (C-SLAM) requires robots to perceive robustly enough to remain localized independently, associate observations across viewpoints and platforms while rejecting false matches from perceptual aliasing, and communicate over intermittent, bandwidth-limited links. Existing multi-robot datasets capture only subsets of these challenges. We present the Northeastern University…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40204">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40204">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>Controllable Biophysical Human Faces<span class="feed-name">Minghao Liu, Stephane Grabli, Sébastien Speierer, Nikolaos Sarafianos, et al.</span></summary>
-            <p class="summary">We present a novel generative model that synthesizes photorealistic, biophysically plausible faces by capturing the intricate relationships between facial geometry and biophysical attributes. Our approach models facial appearance in a biophysically grounded manner, allowing for the editing of both high-level attributes such as age and gender, as well as low-level biophysical properties such as…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40133">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40133">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains<span class="feed-name">Su Hyeong Lee, Jordan Fisher, Ben Levinstein</span></summary>
-            <p class="summary">AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40127">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40127">arxiv</a></p>
-          </details>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="date">↑ 0</div>
-        <div class="content">
-          <details>
-            <summary>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys<span class="feed-name">Lauren E. Gillespie, Elena Sierra, Kevin Valencia, Sherrie Wang, et al.</span></summary>
-            <p class="summary">Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species…</p>
-            <p class="link-line"><a href="https://huggingface.co/papers/2612.40122">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40122">arxiv</a></p>
+            <summary>Calibrated Refusal Optimization for Multimodal Tool-Use Agents<span class="feed-name">Hyemin Boo, Yeongeun Byeon, Jiyoung Lee</span></summary>
+            <p class="summary">Multimodal tool-use agents have solved complex multimodal reasoning tasks beyond their initial perceptual capabilities. However, this work shows that agentic fine-tuning can sharply degrade their ability to recognize unanswerable questions, a phenomenon we term refusal collapse. We present Rotus, a post-training calibration stage that equips existing agents, including CoF, DeepEyesV2, and Metis,…</p>
+            <p class="link-line"><a href="https://huggingface.co/papers/2612.40753">huggingface</a> &middot; <a href="https://arxiv.org/abs/2612.40753">arxiv</a></p>
           </details>
         </div>
       </div>
